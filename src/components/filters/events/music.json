@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Music genre",
+    "key": "music_genre",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "rock",
+        "name": "Rock"
+      },
+      {
+        "value": "pop",
+        "name": "Pop"
+      },
+      {
+        "value": "jazz",
+        "name": "Jazz"
+      },
+      {
+        "value": "electronic",
+        "name": "Electronic"
+      },
+      {
+        "value": "classical",
+        "name": "Classical"
+      }
+    ]
+  },
+  {
+    "name": "Event date",
+    "key": "event_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker",
+    "options": {}
+  },
+  {
+    "name": "Venue type",
+    "key": "venue_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "indoor",
+        "name": "Indoor"
+      },
+      {
+        "value": "outdoor",
+        "name": "Outdoor"
+      },
+      {
+        "value": "club",
+        "name": "Club"
+      },
+      {
+        "value": "concert_hall",
+        "name": "Concert Hall"
+      }
+    ]
+  }
+]

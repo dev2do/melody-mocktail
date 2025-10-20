@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  melodyfe:
+    image: melodyfe:$BUILD_TAG
+    ports:
+      - "3035:3035"
+    restart: always
+    container_name: melodyfe_cont
+    

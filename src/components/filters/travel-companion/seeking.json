@@ -1,0 +1,424 @@
+[
+  {
+    "name": "Gender",
+    "key": "gender",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "male",
+        "name": "Male"
+      },
+      {
+        "value": "female",
+        "name": "Female"
+      },
+      {
+        "value": "any",
+        "name": "Any"
+      }
+    ]
+  },
+  {
+    "name": "From City",
+    "key": "from_city",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "city_search",
+    "placeholder": "Search from cities",
+    "options": [
+      {
+        "value": "new york",
+        "name": "New York"
+      },
+      {
+        "value": "los angeles",
+        "name": "Los Angeles"
+      },
+      {
+        "value": "paris",
+        "name": "Paris"
+      },
+      {
+        "value": "tokyo",
+        "name": "Tokyo"
+      },
+      {
+        "value": "dubai",
+        "name": "Dubai"
+      },
+      {
+        "value": "singapore",
+        "name": "Singapore"
+      },
+      {
+        "value": "hong kong",
+        "name": "Hong Kong"
+      },
+      {
+        "value": "frankfurt",
+        "name": "Frankfurt"
+      }
+    ]
+  },
+  {
+    "name": "To City",
+    "key": "to_city",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "city_search",
+    "placeholder": "Search to cities",
+    "options": [
+      {
+        "value": "new_york",
+        "name": "New York"
+      },
+      {
+        "value": "los_angeles",
+        "name": "Los Angeles"
+      },
+      {
+        "value": "paris",
+        "name": "Paris"
+      },
+      {
+        "value": "tokyo",
+        "name": "Tokyo"
+      },
+      {
+        "value": "dubai",
+        "name": "Dubai"
+      },
+      {
+        "value": "singapore",
+        "name": "Singapore"
+      },
+      {
+        "value": "hong_kong",
+        "name": "Hong Kong"
+      },
+      {
+        "value": "frankfurt",
+        "name": "Frankfurt"
+      }
+    ]
+  },
+  {
+    "name": "From Airport",
+    "key": "from_airport_code",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "airport_search",
+    "placeholder": "Search from airports",
+    "options": [
+      {
+        "value": "JFK",
+        "name": "JFK - New York"
+      },
+      {
+        "value": "LHR",
+        "name": "LHR - London Heathrow"
+      },
+      {
+        "value": "LAX",
+        "name": "LAX - Los Angeles"
+      },
+      {
+        "value": "CDG",
+        "name": "CDG - Paris"
+      },
+      {
+        "value": "NRT",
+        "name": "NRT - Tokyo Narita"
+      },
+      {
+        "value": "DXB",
+        "name": "DXB - Dubai"
+      },
+      {
+        "value": "SIN",
+        "name": "SIN - Singapore"
+      },
+      {
+        "value": "HKG",
+        "name": "HKG - Hong Kong"
+      },
+      {
+        "value": "SYD",
+        "name": "SYD - Sydney"
+      },
+      {
+        "value": "FRA",
+        "name": "FRA - Frankfurt"
+      }
+    ]
+  },
+  {
+    "name": "To Airport",
+    "key": "to_airport_code",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "airport_search",
+    "placeholder": "Search to airports",
+    "options": [
+      {
+        "value": "JFK",
+        "name": "JFK - New York"
+      },
+      {
+        "value": "LHR",
+        "name": "LHR - London Heathrow"
+      },
+      {
+        "value": "LAX",
+        "name": "LAX - Los Angeles"
+      },
+      {
+        "value": "CDG",
+        "name": "CDG - Paris"
+      },
+      {
+        "value": "NRT",
+        "name": "NRT - Tokyo Narita"
+      },
+      {
+        "value": "DXB",
+        "name": "DXB - Dubai"
+      },
+      {
+        "value": "SIN",
+        "name": "SIN - Singapore"
+      },
+      {
+        "value": "HKG",
+        "name": "HKG - Hong Kong"
+      },
+      {
+        "value": "SYD",
+        "name": "SYD - Sydney"
+      },
+      {
+        "value": "FRA",
+        "name": "FRA - Frankfurt"
+      }
+    ]
+  },
+  {
+    "name": "Departure Date",
+    "key": "from_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker"
+  },
+  {
+    "name": "Return Date",
+    "key": "to_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker"
+  },
+  {
+    "name": "Min Age",
+    "key": "min_age",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "18",
+        "name": "18+"
+      },
+      {
+        "value": "21",
+        "name": "21+"
+      },
+      {
+        "value": "25",
+        "name": "25+"
+      },
+      {
+        "value": "30",
+        "name": "30+"
+      },
+      {
+        "value": "35",
+        "name": "35+"
+      },
+      {
+        "value": "40",
+        "name": "40+"
+      },
+      {
+        "value": "50",
+        "name": "50+"
+      }
+    ]
+  },
+  {
+  "name": "All Filter",
+  "key": "featured_filter",
+  "filterBar": true,
+  "allFilters": true ,
+  "type": "popup",
+  "options": [
+    {
+      "value": "premium",
+      "name": "Premium Listings"
+    },
+    {
+      "value": "top_rated",
+      "name": "Top Rated"
+    },
+    {
+      "value": "verified",
+      
+      "name": "Verified Only"
+    }
+  ]
+},
+  {
+    "name": "Max Age",
+    "key": "max_age",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "25",
+        "name": "25"
+      },
+      {
+        "value": "30",
+        "name": "30"
+      },
+      {
+        "value": "35",
+        "name": "35"
+      },
+      {
+        "value": "40",
+        "name": "40"
+      },
+      {
+        "value": "50",
+        "name": "50"
+      },
+      {
+        "value": "60",
+        "name": "60"
+      },
+      {
+        "value": "70",
+        "name": "70+"
+      }
+    ]
+  },
+  {
+    "name": "Languages",
+    "key": "languages_known",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "english",
+        "name": "English"
+      },
+      {
+        "value": "spanish",
+        "name": "Spanish"
+      },
+      {
+        "value": "french",
+        "name": "French"
+      },
+      {
+        "value": "german",
+        "name": "German"
+      },
+      {
+        "value": "italian",
+        "name": "Italian"
+      },
+      {
+        "value": "portuguese",
+        "name": "Portuguese"
+      },
+      {
+        "value": "mandarin",
+        "name": "Mandarin"
+      },
+      {
+        "value": "japanese",
+        "name": "Japanese"
+      },
+      {
+        "value": "korean",
+        "name": "Korean"
+      },
+      {
+        "value": "hindi",
+        "name": "Hindi"
+      },
+      {
+        "value": "telugu",
+        "name": "Telugu"
+      },
+      {
+        "value": "tamil",
+        "name": "Tamil"
+      },
+      {
+        "value": "bengali",
+        "name": "Bengali"
+      },
+      {
+        "value": "marathi",
+        "name": "Marathi"
+      },
+      {
+        "value": "gujarati",
+        "name": "Gujarati"
+      },
+      {
+        "value": "punjabi",
+        "name": "Punjabi"
+      },
+      {
+        "value": "arabic",
+        "name": "Arabic"
+      },
+      {
+        "value": "russian",
+        "name": "Russian"
+      },
+      {
+        "value": "dutch",
+        "name": "Dutch"
+      },
+      {
+        "value": "swedish",
+        "name": "Swedish"
+      }
+    ]
+  },
+  {
+    "name": "Sort by",
+    "key": "sort_by",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "newest_first",
+        "name": "Newest first"
+      },
+      {
+        "value": "travel_date_earliest",
+        "name": "Travel date: Earliest first"
+      }
+    ]
+  }
+
+]

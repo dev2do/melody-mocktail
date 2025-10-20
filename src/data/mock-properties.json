@@ -1,0 +1,222 @@
+[
+  {
+    "id": "prop-1",
+    "title": "Modern Downtown Apartment",
+    "distance": "0.2 miles from City Center",
+    "beds": 2,
+    "baths": 2,
+    "area": "1200 sq.ft",
+    "price": "$2,400/mo",
+    "coordinates": {
+      "lat": 40.7580,
+      "lng": -73.9855
+    },
+    "images": [
+      "https://picsum.photos/id/1018/300/200",
+      "https://picsum.photos/id/1019/300/200",
+      "https://picsum.photos/id/1020/300/200"
+    ],
+    "isPromoted": true,
+    "isNew": false,
+    "amenities": ["Wi-Fi", "Gym", "Parking"],
+    "address": "123 Broadway, New York, NY"
+  },
+  {
+    "id": "prop-2",
+    "title": "Cozy Studio Near Park",
+    "distance": "0.5 miles from City Center",
+    "beds": 1,
+    "baths": 1,
+    "area": "600 sq.ft",
+    "price": "$1,800/mo",
+    "coordinates": {
+      "lat": 40.7614,
+      "lng": -73.9776
+    },
+    "images": [
+      "https://picsum.photos/id/1025/300/200",
+      "https://picsum.photos/id/1026/300/200",
+      "https://picsum.photos/id/1027/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": true,
+    "amenities": ["Wi-Fi", "Laundry"],
+    "address": "456 Park Ave, New York, NY"
+  },
+  {
+    "id": "prop-3",
+    "title": "Luxury Penthouse Suite",
+    "distance": "0.3 miles from City Center",
+    "beds": 3,
+    "baths": 3,
+    "area": "2200 sq.ft",
+    "price": "$5,200/mo",
+    "coordinates": {
+      "lat": 40.7505,
+      "lng": -73.9934
+    },
+    "images": [
+      "https://picsum.photos/id/1040/300/200",
+      "https://picsum.photos/id/1041/300/200",
+      "https://picsum.photos/id/1042/300/200"
+    ],
+    "isPromoted": true,
+    "isNew": true,
+    "amenities": ["Wi-Fi", "Gym", "Pool", "Concierge"],
+    "address": "789 5th Ave, New York, NY"
+  },
+  {
+    "id": "prop-4",
+    "title": "Charming Brooklyn Loft",
+    "distance": "2.1 miles from City Center",
+    "beds": 2,
+    "baths": 1,
+    "area": "1400 sq.ft",
+    "price": "$2,800/mo",
+    "coordinates": {
+      "lat": 40.7282,
+      "lng": -73.9942
+    },
+    "images": [
+      "https://picsum.photos/id/1050/300/200",
+      "https://picsum.photos/id/1051/300/200",
+      "https://picsum.photos/id/1052/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": false,
+    "amenities": ["Wi-Fi", "Exposed Brick", "High Ceilings"],
+    "address": "321 Smith St, Brooklyn, NY"
+  },
+  {
+    "id": "prop-5",
+    "title": "Riverside View Apartment",
+    "distance": "1.2 miles from City Center",
+    "beds": 2,
+    "baths": 2,
+    "area": "1300 sq.ft",
+    "price": "$3,100/mo",
+    "coordinates": {
+      "lat": 40.7489,
+      "lng": -73.9680
+    },
+    "images": [
+      "https://picsum.photos/id/1060/300/200",
+      "https://picsum.photos/id/1061/300/200",
+      "https://picsum.photos/id/1062/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": true,
+    "amenities": ["Wi-Fi", "River View", "Balcony"],
+    "address": "654 East River Dr, New York, NY"
+  },
+  {
+    "id": "prop-6",
+    "title": "Historic Townhouse Room",
+    "distance": "0.8 miles from City Center",
+    "beds": 1,
+    "baths": 1,
+    "area": "800 sq.ft",
+    "price": "$2,200/mo",
+    "coordinates": {
+      "lat": 40.7649,
+      "lng": -73.9808
+    },
+    "images": [
+      "https://picsum.photos/id/1070/300/200",
+      "https://picsum.photos/id/1071/300/200",
+      "https://picsum.photos/id/1072/300/200"
+    ],
+    "isPromoted": true,
+    "isNew": false,
+    "amenities": ["Wi-Fi", "Historic Character", "Garden Access"],
+    "address": "987 Madison Ave, New York, NY"
+  },
+  {
+    "id": "prop-7",
+    "title": "Modern SoHo Loft",
+    "distance": "1.5 miles from City Center",
+    "beds": 2,
+    "baths": 2,
+    "area": "1600 sq.ft",
+    "price": "$4,200/mo",
+    "coordinates": {
+      "lat": 40.7230,
+      "lng": -74.0020
+    },
+    "images": [
+      "https://picsum.photos/id/1080/300/200",
+      "https://picsum.photos/id/1081/300/200",
+      "https://picsum.photos/id/1082/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": true,
+    "amenities": ["Wi-Fi", "Hardwood Floors", "Skylight"],
+    "address": "147 Spring St, New York, NY"
+  },
+  {
+    "id": "prop-8",
+    "title": "Upper East Side Classic",
+    "distance": "1.8 miles from City Center",
+    "beds": 3,
+    "baths": 2,
+    "area": "1800 sq.ft",
+    "price": "$4,500/mo",
+    "coordinates": {
+      "lat": 40.7831,
+      "lng": -73.9712
+    },
+    "images": [
+      "https://picsum.photos/id/1090/300/200",
+      "https://picsum.photos/id/1091/300/200",
+      "https://picsum.photos/id/1092/300/200"
+    ],
+    "isPromoted": true,
+    "isNew": false,
+    "amenities": ["Wi-Fi", "Doorman", "Elevator"],
+    "address": "258 E 78th St, New York, NY"
+  },
+  {
+    "id": "prop-9",
+    "title": "Chelsea Artist Studio",
+    "distance": "0.9 miles from City Center",
+    "beds": 1,
+    "baths": 1,
+    "area": "900 sq.ft",
+    "price": "$2,600/mo",
+    "coordinates": {
+      "lat": 40.7429,
+      "lng": -74.0021
+    },
+    "images": [
+      "https://picsum.photos/id/1100/300/200",
+      "https://picsum.photos/id/1101/300/200",
+      "https://picsum.photos/id/1102/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": true,
+    "amenities": ["Wi-Fi", "Natural Light", "Art Studio Space"],
+    "address": "369 W 23rd St, New York, NY"
+  },
+  {
+    "id": "prop-10",
+    "title": "Financial District High-Rise",
+    "distance": "1.4 miles from City Center",
+    "beds": 2,
+    "baths": 2,
+    "area": "1100 sq.ft",
+    "price": "$3,400/mo",
+    "coordinates": {
+      "lat": 40.7074,
+      "lng": -74.0113
+    },
+    "images": [
+      "https://picsum.photos/id/1110/300/200",
+      "https://picsum.photos/id/1111/300/200",
+      "https://picsum.photos/id/1112/300/200"
+    ],
+    "isPromoted": false,
+    "isNew": false,
+    "amenities": ["Wi-Fi", "City Views", "24/7 Security"],
+    "address": "741 Wall St, New York, NY"
+  }
+]

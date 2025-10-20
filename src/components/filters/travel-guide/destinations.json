@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Destination type",
+    "key": "destination_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "city",
+        "name": "City"
+      },
+      {
+        "value": "beach",
+        "name": "Beach"
+      },
+      {
+        "value": "mountain",
+        "name": "Mountain"
+      },
+      {
+        "value": "countryside",
+        "name": "Countryside"
+      }
+    ]
+  },
+  {
+    "name": "Season",
+    "key": "season",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "spring",
+        "name": "Spring"
+      },
+      {
+        "value": "summer",
+        "name": "Summer"
+      },
+      {
+        "value": "fall",
+        "name": "Fall"
+      },
+      {
+        "value": "winter",
+        "name": "Winter"
+      }
+    ]
+  }
+]

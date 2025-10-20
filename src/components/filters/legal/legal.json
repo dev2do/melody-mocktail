@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Legal area",
+    "key": "legal_area",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "rental_law",
+        "name": "Rental Law"
+      },
+      {
+        "value": "tenant_rights",
+        "name": "Tenant Rights"
+      },
+      {
+        "value": "landlord_issues",
+        "name": "Landlord Issues"
+      },
+      {
+        "value": "contract_law",
+        "name": "Contract Law"
+      }
+    ]
+  },
+  {
+    "name": "Urgency",
+    "key": "urgency",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "urgent",
+        "name": "Urgent"
+      },
+      {
+        "value": "normal",
+        "name": "Normal"
+      },
+      {
+        "value": "general_inquiry",
+        "name": "General Inquiry"
+      }
+    ]
+  }
+]

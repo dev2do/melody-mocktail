@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Cocktail type",
+    "key": "cocktail_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "classic",
+        "name": "Classic Cocktails"
+      },
+      {
+        "value": "craft",
+        "name": "Craft Cocktails"
+      },
+      {
+        "value": "tasting",
+        "name": "Tasting Events"
+      },
+      {
+        "value": "workshop",
+        "name": "Cocktail Workshops"
+      }
+    ]
+  },
+  {
+    "name": "Event date",
+    "key": "event_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker",
+    "options": {}
+  },
+  {
+    "name": "Price range",
+    "key": "price_range",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "0-30",
+        "name": "$0 - $30"
+      },
+      {
+        "value": "30-60",
+        "name": "$30 - $60"
+      },
+      {
+        "value": "60-100",
+        "name": "$60 - $100"
+      },
+      {
+        "value": "100+",
+        "name": "$100+"
+      }
+    ]
+  }
+]

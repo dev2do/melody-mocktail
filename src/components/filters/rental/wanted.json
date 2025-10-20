@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Rental type",
+    "key": "rental_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "entire_property",
+        "name": "Entire Property"
+      },
+      {
+        "value": "multiple_rooms",
+        "name": "Multiple Rooms"
+      },
+      {
+        "value": "single_room",
+        "name": "Single Room"
+      },
+      {
+        "value": "shared_room",
+        "name": "Shared Rooms"
+      }
+    ]
+  },
+  {
+    "name": "City",
+    "key": "city",
+    "filterBar": true,
+    "allFilters": true,
+      "type": "city_search",
+      "placeholder": "Search from cities",
+    "options": [
+      {
+        "value": "texas",
+        "name": "Texas"
+      },
+      {
+        "value": "new_york",
+        "name": "New York"
+      },
+      {
+        "value": "florida",
+        "name": "Florida"
+      },
+      {
+        "value": "austin",
+        "name": "Austin"
+      }
+    ]
+  },
+  {
+    "name": "Available from",
+    "key": "available_from_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker",
+    "options": {}
+  },
+  {
+    "name": "Budget",
+    "key": "budget",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "0-500",
+        "name": "< $500"
+      },
+      {
+        "value": "500-1000",
+        "name": "$500 - $1000"
+      },
+      {
+        "value": "1000-1500",
+        "name": "$1000 - $1500"
+      },
+      {
+        "value": "1500",
+        "name": "$1500+"
+      }
+    ]
+  },
+  {
+    "name": "Rent duration",
+    "key": "rent_duration",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "3_months",
+        "name": "3 months"
+      },
+      {
+        "value": "6_months",
+        "name": "6 months"
+      },
+      {
+        "value": "12_months",
+        "name": "12 months"
+      }
+    ]
+  },
+  {
+    "name": "Sublease",
+    "key": "sublease",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "true",
+        "name": "Yes"
+      },
+      {
+        "value": "false",
+        "name": "No"
+      }
+    ]
+  },
+  {
+  "name": "All Filter",
+  "key": "featured_filter",
+  "filterBar": true,
+  "allFilters": true ,
+  "type": "popup",
+  "options": [
+    {
+      "value": "premium",
+      "name": "Premium Listings"
+    },
+    {
+      "value": "top_rated",
+      "name": "Top Rated"
+    },
+    {
+      "value": "verified",
+      
+      "name": "Verified Only"
+    }
+  ]
+},
+  {
+    "name": "Sort by",
+    "key": "sort_by",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "newest_first",
+        "name": "Newest first"
+      },
+      {
+        "value": "rent_low_to_high",
+        "name": "Price: Low to High"
+      },
+      {
+        "value": "rent_high_to_low",
+        "name": "Price: High to Low"
+      },
+      {
+        "value": "available_date_earliest",
+        "name": "Available date: Earliest first"
+      }
+    ]
+  }
+]

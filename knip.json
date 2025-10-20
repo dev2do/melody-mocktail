@@ -1,0 +1,4 @@
+{
+  "ignore": ["app/**"],
+  "include": ["files"]
+}

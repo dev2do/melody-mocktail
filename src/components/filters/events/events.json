@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Event type",
+    "key": "event_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "music",
+        "name": "Music"
+      },
+      {
+        "value": "cocktail",
+        "name": "Cocktail"
+      },
+      {
+        "value": "networking",
+        "name": "Networking"
+      },
+      {
+        "value": "social",
+        "name": "Social"
+      }
+    ]
+  },
+  {
+    "name": "Date",
+    "key": "event_date",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "datepicker",
+    "options": {}
+  },
+  {
+    "name": "Price range",
+    "key": "price_range",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "free",
+        "name": "Free"
+      },
+      {
+        "value": "0-25",
+        "name": "$0 - $25"
+      },
+      {
+        "value": "25-50",
+        "name": "$25 - $50"
+      },
+      {
+        "value": "50+",
+        "name": "$50+"
+      }
+    ]
+  }
+]

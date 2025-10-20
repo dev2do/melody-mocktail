@@ -1,0 +1,69 @@
+[
+  {
+    "name": "Trip type",
+    "key": "trip_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "adventure",
+        "name": "Adventure"
+      },
+      {
+        "value": "relaxation",
+        "name": "Relaxation"
+      },
+      {
+        "value": "cultural",
+        "name": "Cultural"
+      },
+      {
+        "value": "business",
+        "name": "Business"
+      }
+    ]
+  },
+  {
+    "name": "Group size",
+    "key": "group_size",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "solo",
+        "name": "Solo (1 person)"
+      },
+      {
+        "value": "couple",
+        "name": "Couple (2 people)"
+      },
+      {
+        "value": "small_group",
+        "name": "Small group (3-5)"
+      },
+      {
+        "value": "large_group",
+        "name": "Large group (6+)"
+      }
+    ]
+  },
+  {
+    "name": "Sort by",
+    "key": "sort_by",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "newest_first",
+        "name": "Newest first"
+      },
+      {
+        "value": "travel_date_earliest",
+        "name": "Travel date: Earliest first"
+      }
+    ]
+  }
+]

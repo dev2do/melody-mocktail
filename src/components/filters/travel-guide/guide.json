@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Guide type",
+    "key": "guide_type",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "local_guide",
+        "name": "Local Guide"
+      },
+      {
+        "value": "tour_guide",
+        "name": "Tour Guide"
+      },
+      {
+        "value": "cultural_guide",
+        "name": "Cultural Guide"
+      },
+      {
+        "value": "adventure_guide",
+        "name": "Adventure Guide"
+      }
+    ]
+  },
+  {
+    "name": "Experience level",
+    "key": "experience_level",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "beginner",
+        "name": "Beginner Friendly"
+      },
+      {
+        "value": "intermediate",
+        "name": "Intermediate"
+      },
+      {
+        "value": "advanced",
+        "name": "Advanced"
+      }
+    ]
+  }
+]

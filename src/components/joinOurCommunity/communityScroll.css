@@ -1,0 +1,26 @@
+.vertical-slider {
+  display: flex;
+  flex-direction: column;
+  animation: scroll-vertical var(--duration) linear infinite;
+  gap: 12px;
+}
+
+.vertical-slider.paused,
+.group:hover .vertical-slider {
+  animation-play-state: paused;
+}
+
+.vertical-item {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+/* Animation keyframes */
+@keyframes scroll-vertical {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}

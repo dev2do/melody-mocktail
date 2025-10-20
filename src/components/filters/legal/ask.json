@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Question category",
+    "key": "question_category",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "rental_dispute",
+        "name": "Rental Dispute"
+      },
+      {
+        "value": "lease_terms",
+        "name": "Lease Terms"
+      },
+      {
+        "value": "eviction",
+        "name": "Eviction"
+      },
+      {
+        "value": "security_deposit",
+        "name": "Security Deposit"
+      }
+    ]
+  },
+  {
+    "name": "Urgency level",
+    "key": "urgency_level",
+    "filterBar": true,
+    "allFilters": true,
+    "type": "dropdown",
+    "options": [
+      {
+        "value": "immediate",
+        "name": "Immediate"
+      },
+      {
+        "value": "within_week",
+        "name": "Within a week"
+      },
+      {
+        "value": "general",
+        "name": "General inquiry"
+      }
+    ]
+  }
+]
